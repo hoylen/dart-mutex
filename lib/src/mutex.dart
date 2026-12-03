@@ -1,4 +1,4 @@
-part of mutex;
+part of '../mutex.dart';
 
 /// Mutual exclusion.
 ///
