@@ -1,4 +1,4 @@
-part of mutex;
+part of '../mutex.dart';
 
 //################################################################
 /// Internal representation of a request for a lock.
